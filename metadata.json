@@ -1,0 +1,5 @@
+{
+  "name": "MySQL MCP Builder",
+  "description": "A visual tool to design and generate Model Context Protocol (MCP) servers for MySQL databases, featuring Gemini-powered code assistance.",
+  "requestFramePermissions": []
+}
